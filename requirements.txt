@@ -1,0 +1,23 @@
+# Advanced Password Generator Requirements
+# 
+# This application uses only Python standard library modules.
+# No external dependencies are required.
+#
+# Python version requirement:
+# Python >= 3.6 (for f-strings, type hints, and modern tkinter features)
+#
+# Standard library modules used:
+# - tkinter (GUI framework)
+# - secrets (cryptographically secure random generation)
+# - string (character set definitions)
+# - json (settings and data export)
+# - csv (password export functionality)
+# - hashlib (cryptographic operations)
+# - re (regular expressions)
+# - threading (background operations)
+# - datetime (timestamp generation)
+# - os (file system operations)
+# - math (entropy calculations)
+# - random (fallback operations - not used for password generation)
+#
+# No external packages required - pure Python standard library implementation
